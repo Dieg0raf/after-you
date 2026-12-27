@@ -6,7 +6,16 @@
 
 A trailer about where AI might take us. An AI was asked what it thinks happens next, and it gives three endings. It is a guess, not a prediction.
 
-Written, rendered and scored in code by Claude (Opus 5.6), from my prompts. No filmed footage, and the voices are computer-made.
+Written, rendered and scored in code by Claude, from my prompts. No filmed footage, and the voices are computer-made.
+
+## Made with
+
+| | |
+| --- | --- |
+| Anthropic model | Claude Opus 5.6 (`claude-opus-5-6`), the only one used |
+| Reasoning level | High |
+| Tool | Claude Code, in T3 Code |
+| Date | 24 December 2026 |
 
 ## Code
 
